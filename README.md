@@ -1,64 +1,126 @@
-<h1 align="center">d e v a</h1>
-
-<p align="center">
-  <strong>Devansh Rajesh</strong> — student, engineer, and founder of <a href="https://buildkre.com" target="_blank">BuildKRE</a>
-</p>
-
-<p align="center">
-  I build software, test ideas, and turn them into products people can use.
-</p>
-
----
-
-## Now
-
-- Building **Arigo** — a student platform for opportunities, competitions, projects, and community
-- Running **KRE Labs** — experiments, prototypes, and new ideas under BuildKRE
-
----
-
-## BuildKRE
-
-<p align="center">
-  <a href="https://buildkre.com target="_blank"">
+<div align="center">
+  <br />
+  <a href="https://www.imdevanshrajesh.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/buildkre-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/buildkre-light.svg">
-      <img alt="BuildKRE" src="./assets/buildkre-light.svg" height="48">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/devanshrajesh-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/devanshrajesh-light.svg" />
+      <img alt="Devansh Rajesh" src="./assets/devanshrajesh-light.svg" height="64" />
     </picture>
   </a>
-</p>
+  <br /><br />
+  <p>
+    <strong>Student, engineer, and founder of <a href="https://buildkre.com">BuildKRE</a></strong> · UAE
+  </p>
+  <p>
+    <sub>I take systems apart to understand them, then build tools people can actually use.</sub>
+  </p>
+  <p>
+    <a href="https://www.imdevanshrajesh.com">imdevanshrajesh.com</a> &nbsp;·&nbsp;
+    <a href="https://buildkre.com">buildkre.com</a> &nbsp;·&nbsp;
+    <a href="https://github.com/imdevanshrajesh">@imdevanshrajesh</a>
+  </p>
+</div>
 
-Independent student-led studio: products, communities, open source, and labs.
-
-Build. Create. Reimagine.
-
-**[buildkre.com](https://buildkre.com)**
-
----
-
-## Stack
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+<br />
 
 ---
 
-## Socials
+<br />
+
+<div align="center">
+  <a href="https://buildkre.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/buildkre-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/buildkre-light.svg" />
+      <img alt="BuildKRE" src="./assets/buildkre-light.svg" height="44" />
+    </picture>
+  </a>
+  <br /><br />
+  <p>
+    Independent student-led studio building software, communities, open-source tools, and labs.
+    <br />
+    <em>Build. Create. Reimagine.</em>
+  </p>
+</div>
+
+<br />
+
+### Sub-projects
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="440">
+        <br />
+        <!-- Add link when ready: <a href="https://..."> -->
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/mtm-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/mtm-light.svg" />
+          <img alt="Model to Method" src="./assets/mtm-light.svg" height="36" />
+        </picture>
+        <!-- </a> -->
+        <br /><br />
+        <sub>Model to Method</sub>
+        <br /><br />
+      </td>
+      <td align="center" width="440">
+        <br />
+        <!-- Add link when ready: <a href="https://..."> -->
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/lunakre-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/lunakre-light.svg" />
+          <img alt="Lunakre" src="./assets/lunakre-light.svg" height="36" />
+        </picture>
+        <!-- </a> -->
+        <br /><br />
+        <sub>Lunakre</sub>
+        <br /><br />
+      </td>
+    </tr>
+  </table>
+</div>
+
+<br />
+
+### Also building
+
+- **[Arigo](https://arigo.buildkre.com)** — student organization connecting people with opportunities, competitions, projects, and events
+- **[Campus](https://iissboys.com)** — platform for the IISS boys student council, events, and competitions
+- **KRE Labs** — experiments, prototypes, and independent research under BuildKRE
+
+---
+
+### Stack
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-1f2328?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-1f2328?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-1f2328?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Java-1f2328?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Next.js-1f2328?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-1f2328?style=flat-square&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-1f2328?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Vite-1f2328?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/PostgreSQL-1f2328?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Git-1f2328?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Cloudflare-1f2328?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Vercel-1f2328?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+</div>
+
+---
+
+<div align="center">
+  <a href="https://www.imdevanshrajesh.com"><img src="https://img.shields.io/badge/Website-imdevanshrajesh.com-21262d?style=for-the-badge&labelColor=111111" alt="Website" /></a>
+  <a href="https://buildkre.com"><img src="https://img.shields.io/badge/BuildKRE-buildkre.com-21262d?style=for-the-badge&labelColor=111111" alt="BuildKRE" /></a>
+  <a href="https://github.com/imdevanshrajesh"><img src="https://img.shields.io/badge/GitHub-@imdevanshrajesh-21262d?style=for-the-badge&labelColor=111111&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://x.com/imdevanshrajesh"><img src="https://img.shields.io/badge/X-@imdevanshrajesh-21262d?style=for-the-badge&labelColor=111111&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://youtube.com/@imdevanshrajesh"><img src="https://img.shields.io/badge/YouTube-@imdevanshrajesh-21262d?style=for-the-badge&labelColor=111111&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://instagram.com/imdevanshrajesh"><img src="https://img.shields.io/badge/Instagram-@imdevanshrajesh-21262d?style=for-the-badge&labelColor=111111&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://ko-fi.com/imdevanshrajesh"><img src="https://img.shields.io/badge/Ko--fi-@imdevanshrajesh-21262d?style=for-the-badge&labelColor=111111&logo=ko-fi&logoColor=white" alt="Ko-fi" /></a>
+</div>
+
+<br />
 
 <p align="center">
-  <a href="https://urnotdeva.com" target="_blank"><img src="https://img.shields.io/badge/Website-urnotdeva.com-0a0a09?style=for-the-badge" alt="Website"/></a>
-  <a href="https://buildkre.com" target="_blank"><img src="https://img.shields.io/badge/BuildKRE-buildkre.com-0a0a09?style=for-the-badge" alt="BuildKRE"/></a>
-  <a href="https://github.com/imdevanshrajesh" target="_blank"><img src="https://img.shields.io/badge/GitHub-imdevanshrajesh-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://x.com/imdevanshrajesh" target="_blank"><img src="https://img.shields.io/badge/X-imdevanshrajesh-000000?style=for-the-badge&logo=X&logoColor=white" alt="X"/></a>
-  <a href="https://youtube.com/@imdevanshrajesh" target="_blank"><img src="https://img.shields.io/badge/YouTube-imdevanshrajesh-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-  <a href="https://instagram.com/imdevanshrajesh" target="_blank"><img src="https://img.shields.io/badge/Instagram-imdevanshrajesh-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <a href="https://ko-fi.com/imdevanshrajesh" target="_blank"><img src="https://img.shields.io/badge/Ko--fi-imdevanshrajesh-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"/></a>
-  <a href="mailto:hello@urnotdeva.com" target="_blank"><img src="https://img.shields.io/badge/Email-hello@urnotdeva.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <sub>Coding · Mathematics · Physics — Build, test, learn, improve.</sub>
 </p>
-
----
